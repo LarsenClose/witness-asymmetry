@@ -876,7 +876,7 @@ private theorem fourF_top_eq : fourF Four.top = Four.top := rfl
 -- We prove this by case analysis on fourOmegaSup s.
 
 open Classical in
-private theorem four_F_continuous (s : Nat → Four) (hmono : ∀ n, fourLe (s n) (s (n + 1))) :
+private theorem four_F_continuous (s : Nat → Four) (_hmono : ∀ n, fourLe (s n) (s (n + 1))) :
     fourF (fourOmegaSup s) = fourOmegaSup (fun n => fourF (s n)) := by
   -- Case analysis on the value of fourOmegaSup s
   unfold fourOmegaSup
@@ -983,7 +983,7 @@ private theorem four_F_continuous (s : Nat → Four) (hmono : ∀ n, fourLe (s n
 
 -- Co-continuity for fourF on non-increasing chains.
 open Classical in
-private theorem four_F_cocontinuous (s : Nat → Four) (hdecr : ∀ n, fourLe (s (n + 1)) (s n)) :
+private theorem four_F_cocontinuous (s : Nat → Four) (_hdecr : ∀ n, fourLe (s (n + 1)) (s n)) :
     fourF (fourOmegaInf s) = fourOmegaInf (fun n => fourF (s n)) := by
   unfold fourOmegaInf
   split

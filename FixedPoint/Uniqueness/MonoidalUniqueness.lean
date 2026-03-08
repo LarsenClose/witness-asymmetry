@@ -193,7 +193,7 @@ The uniqueness argument is factored as:
 | Step | Statement                          | Status       | Reference                     |
 |------|------------------------------------|--------------|-------------------------------|
 | (a)  | Right adjoints are unique          | **Proved**   | `rightAdjointForcedToIHom`    |
-| (b)  | M = ihom of BV monoidal structure  | **Proved (given adj)** | Adj hypothesis requires Claim A (Tier 3) |
+| (b)  | M = ihom of BV monoidal structure  | **Proved (given adj)** | Requires Claim A (Tier 3) |
 | (c)  | Therefore M is unique              | **Proved**   | `bv_uniqueness_pipeline`      |
 
 All three steps are fully proved (0 sorry) against Mathlib.
